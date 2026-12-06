@@ -50,7 +50,8 @@ export const LogFilterBar = ({ filters, setFilters }: LogFilterBarProps) => {
     !!filters.ubicacion ||
     !!filters.punto_acceso ||
     !!filters.cedula ||
-    !!filters.tarjeta;
+    !!filters.tarjeta ||
+    !!filters.fecha;
 
   return (
     <Flex
@@ -140,6 +141,28 @@ export const LogFilterBar = ({ filters, setFilters }: LogFilterBarProps) => {
           value={filters.tarjeta || ""}
           onChange={handleChange}
           pl="11"
+          h="36px"
+          bg="white"
+          borderRadius="full"
+          border="1px solid"
+          borderColor="gray.200"
+          fontSize="sm"
+          _focus={{
+            borderColor: "brand.500",
+            ring: "1px",
+            ringColor: "brand.500",
+          }}
+        />
+      </Box>
+
+      {/* Filtro por fecha */}
+      <Box w={{ base: "full", md: "190px" }}>
+        <Input
+          type="date"
+          name="fecha"
+          aria-label="Filtrar por fecha"
+          value={filters.fecha || ""}
+          onChange={handleChange}
           h="36px"
           bg="white"
           borderRadius="full"

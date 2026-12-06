@@ -27,6 +27,7 @@ export const useLogs = () => {
         params.append("puntoDeAccesoId", filters.punto_acceso);
       if (filters.cedula) params.append("cedula", filters.cedula);
       if (filters.tarjeta) params.append("tarjeta", filters.tarjeta);
+      if (filters.fecha) params.append("fecha", filters.fecha);
 
       const url = `${API_CONFIG.ENDPOINTS.LOGS}?${params.toString()}`;
       const response = await apiFetch(url);

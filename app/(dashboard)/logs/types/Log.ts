@@ -48,4 +48,5 @@ export interface LogQueryParams {
   punto_acceso?: string;
   cedula?: string;
   tarjeta?: string;
+  fecha?: string;
 }

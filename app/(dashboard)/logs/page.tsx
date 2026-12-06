@@ -29,7 +29,7 @@ export default function LogsPage() {
 
   return (
     <Box bg="gray.50/40" display="flex" flexDirection="column" h="full">
-      {/* Barra de Filtros: Ubicación, Punto de Acceso, Cédula y Tarjeta */}
+      {/* Barra de filtros de ubicación, punto de acceso, cédula, tarjeta y fecha */}
       <LogFilterBar filters={filters} setFilters={setFilters} />
 
       {/* Tabla de Datos de Solo Lectura */}

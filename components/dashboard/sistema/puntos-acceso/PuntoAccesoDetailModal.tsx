@@ -1,6 +1,13 @@
 import React from "react";
 import { VStack, Grid, HStack, Text, Button, Badge } from "@chakra-ui/react";
-import { Router, MapPin, Calendar, Clock } from "lucide-react";
+import {
+  Router,
+  MapPin,
+  Calendar,
+  Clock,
+  RefreshCw,
+  Cpu,
+} from "lucide-react";
 import { DetailItem } from "@/components";
 import { BaseModal } from "@/components/dashboard/BaseModal";
 import { PuntoAcceso } from "@/app/(dashboard)/sistema/puntos-de-acceso/types/PuntoAcceso";
@@ -124,6 +131,22 @@ export const PuntoAccesoDetailModal = ({
             icon={<MapPin size={18} />}
             label="Ubicación Asignada"
             value={punto.ubicacion?.nombre || "Sin Asignar"}
+          />
+          <DetailItem
+            icon={<RefreshCw size={18} />}
+            label="Sincronización"
+            value={
+              punto.esta_sincronizado === undefined
+                ? "No disponible"
+                : punto.esta_sincronizado
+                  ? "Sincronizado"
+                  : "No sincronizado"
+            }
+          />
+          <DetailItem
+            icon={<Cpu size={18} />}
+            label="Versión del dispositivo"
+            value={punto.version === undefined ? "No disponible" : String(punto.version)}
           />
           <DetailItem
             icon={<Calendar size={18} />}

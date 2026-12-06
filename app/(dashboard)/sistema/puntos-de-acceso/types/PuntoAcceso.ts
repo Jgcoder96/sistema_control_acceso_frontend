@@ -6,6 +6,8 @@ export interface PuntoAcceso {
   id: string;
   nombre: string;
   mac: string;
+  esta_sincronizado?: boolean;
+  version?: number;
   creado_el?: string | null;
   actualizado_el?: string | null;
   eliminado_el?: string | null;

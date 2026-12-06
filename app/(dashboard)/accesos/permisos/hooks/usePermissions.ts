@@ -26,7 +26,7 @@ export const usePermissions = () => {
     page: 1,
     limit: 10,
     search: "",
-    status: "active",
+    status: "all",
   });
 
   // Estado del modal de notificaciones (éxito/error)

@@ -90,7 +90,7 @@ export const LogDetailModal = ({
           >
             <Text
               fontSize="xs"
-              color="gray.500"
+              color="#23272f"
               fontWeight="bold"
               textTransform="uppercase"
               letterSpacing="wider"
@@ -160,7 +160,7 @@ export const LogDetailModal = ({
           >
             <Text
               fontSize="xs"
-              color="gray.500"
+              color="#23272f"
               fontWeight="bold"
               textTransform="uppercase"
               letterSpacing="wider"
@@ -188,7 +188,7 @@ export const LogDetailModal = ({
               </Avatar.Root>
 
               <VStack align="start" gap={1} flex="1" justify="center" h="full">
-                <Text fontSize="sm" fontWeight="bold" color="gray.800">
+                <Text fontSize="sm" fontWeight="bold" color="#23272f">
                   {usuario
                     ? `${usuario.nombre} ${usuario.apellido || ""}`
                     : tarjeta
@@ -198,18 +198,18 @@ export const LogDetailModal = ({
 
                 <VStack align="start" gap={1} mt={1}>
                   {usuario?.cedula && (
-                    <HStack color="gray.500" fontSize="xs">
+                    <HStack color="#23272f" fontSize="xs">
                       <Fingerprint size={12} />{" "}
                       <Text>CI: {usuario.cedula}</Text>
                     </HStack>
                   )}
                   {usuario?.correo && (
-                    <HStack color="gray.500" fontSize="xs">
+                    <HStack color="#23272f" fontSize="xs">
                       <Mail size={12} /> <Text>{usuario.correo}</Text>
                     </HStack>
                   )}
                   {!usuario && (
-                    <Text fontSize="xs" color="gray.400" fontStyle="italic">
+                    <Text fontSize="xs" color="#23272f" fontStyle="italic">
                       Sin información de contacto.
                     </Text>
                   )}
@@ -231,7 +231,7 @@ export const LogDetailModal = ({
           >
             <Text
               fontSize="xs"
-              color="gray.500"
+              color="#23272f"
               fontWeight="bold"
               textTransform="uppercase"
               letterSpacing="wider"
@@ -242,23 +242,23 @@ export const LogDetailModal = ({
 
             <VStack align="start" gap={3}>
               <Box>
-                <Text fontSize="xs" color="gray.500" mb={0.5}>
+                <Text fontSize="xs" color="#23272f" mb={0.5}>
                   ID Tarjeta Pasada (RAW)
                 </Text>
                 <HStack>
                   <CreditCard size={14} color="var(--chakra-colors-blue-500)" />
-                  <Text fontSize="sm" fontWeight="bold" color="gray.800">
+                  <Text fontSize="sm" fontWeight="bold" color="#23272f">
                     {log.codigo_tarjeta_raw || "N/A"}
                   </Text>
                 </HStack>
               </Box>
               <Box>
-                <Text fontSize="xs" color="gray.500" mb={0.5}>
+                <Text fontSize="xs" color="#23272f" mb={0.5}>
                   Tarjeta Vinculada al Sistema
                 </Text>
                 <HStack>
                   <Key size={14} color="var(--chakra-colors-blue-500)" />
-                  <Text fontSize="sm" fontWeight="bold" color="gray.800">
+                  <Text fontSize="sm" fontWeight="bold" color="#23272f">
                     {tarjetaCodigo || "Ninguna"}
                   </Text>
                 </HStack>
@@ -276,7 +276,7 @@ export const LogDetailModal = ({
           >
             <Text
               fontSize="xs"
-              color="gray.500"
+              color="#23272f"
               fontWeight="bold"
               textTransform="uppercase"
               letterSpacing="wider"
@@ -287,23 +287,23 @@ export const LogDetailModal = ({
 
             <VStack align="start" gap={3}>
               <Box>
-                <Text fontSize="xs" color="gray.500" mb={0.5}>
+                <Text fontSize="xs" color="#23272f" mb={0.5}>
                   Ubicación / Piso
                 </Text>
                 <HStack>
                   <MapPin size={14} color="var(--chakra-colors-orange-500)" />
-                  <Text fontSize="sm" fontWeight="bold" color="gray.800">
+                  <Text fontSize="sm" fontWeight="bold" color="#23272f">
                     {ubiName || "N/A"}
                   </Text>
                 </HStack>
               </Box>
               <Box>
-                <Text fontSize="xs" color="gray.500" mb={0.5}>
+                <Text fontSize="xs" color="#23272f" mb={0.5}>
                   Punto de Acceso Específico
                 </Text>
                 <HStack>
                   <Radio size={14} color="var(--chakra-colors-purple-500)" />
-                  <Text fontSize="sm" fontWeight="bold" color="gray.800">
+                  <Text fontSize="sm" fontWeight="bold" color="#23272f">
                     {ptoName || "N/A"}
                   </Text>
                 </HStack>

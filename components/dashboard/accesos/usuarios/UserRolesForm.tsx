@@ -83,7 +83,7 @@ export const UserRolesForm = ({
   return (
     <VStack align="stretch" gap={4} w="full">
       <HStack justify="space-between" align="center" w="full">
-        <Text fontSize="xs" fontWeight="bold" color="gray.500">
+        <Text fontSize="xs" fontWeight="bold" color="#23272f">
           SELECCIONA LOS ROLES A ASIGNAR
         </Text>
       </HStack>
@@ -120,7 +120,7 @@ export const UserRolesForm = ({
         </Center>
       ) : allRoles.length === 0 ? (
         <Center h="300px">
-          <Text fontSize="sm" color="gray.400">
+          <Text fontSize="sm" color="#23272f">
             {searchTerm
               ? "No se encontraron roles que coincidan con la búsqueda."
               : "No se encontraron roles registrados."}
@@ -174,11 +174,11 @@ export const UserRolesForm = ({
                       <Text
                         fontWeight="semibold"
                         fontSize="sm"
-                        color="gray.700"
+                        color="#23272f"
                       >
                         {role.nombre}
                       </Text>
-                      <Text fontSize="xs" color="gray.500">
+                      <Text fontSize="xs" color="#23272f">
                         {role.descripcion}
                       </Text>
                     </VStack>

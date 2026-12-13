@@ -74,7 +74,7 @@ export const AsyncDropdown = ({
         borderColor="gray.200"
         fontSize="sm"
         fontWeight="normal"
-        color="gray.700"
+        color="#23272f"
         display="flex"
         justifyContent="space-between"
         alignItems="center"
@@ -153,7 +153,7 @@ export const AsyncDropdown = ({
                 {/* Lista de Opciones con Scroll */}
                 <Box p={1.5} maxH="160px" overflowY="auto" className="custom-scrollbar">
                   {!isLoading && options.length === 0 ? (
-                    <Text fontSize="sm" color="gray.500" textAlign="center" py={4}>
+                    <Text fontSize="sm" color="#23272f" textAlign="center" py={4}>
                       No se encontraron resultados
                     </Text>
                   ) : (
@@ -169,7 +169,7 @@ export const AsyncDropdown = ({
                         py={2.5}
                         fontSize="sm"
                         fontWeight="medium"
-                        color={value === option.value ? "blue.700" : "gray.700"}
+                        color={value === option.value ? "blue.700" : "#23272f"}
                         bg={value === option.value ? "blue.50" : "transparent"}
                         _hover={{ bg: "blue.50", color: "blue.700" }}
                         mt={1}

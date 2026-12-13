@@ -85,7 +85,7 @@ export const FestivoDetailModal = ({
             <Text
               fontSize="2xl"
               fontWeight="bold"
-              color="gray.850"
+              color="#23272f"
               lineHeight="1.2"
             >
               {festivo.nombre}
@@ -149,7 +149,7 @@ export const FestivoDetailModal = ({
           <Text
             fontSize="sm"
             fontWeight="bold"
-            color="gray.700"
+            color="#23272f"
             mb={4}
             flexShrink={0}
           >

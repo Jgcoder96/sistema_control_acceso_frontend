@@ -111,7 +111,7 @@ export const TarjetaDetailModal = ({
             <Text
               fontSize="2xl"
               fontWeight="bold"
-              color="gray.850"
+              color="#23272f"
               lineHeight="1.2"
             >
               {tarjeta.codigo}
@@ -156,7 +156,7 @@ export const TarjetaDetailModal = ({
               <Text
                 fontWeight="bold"
                 fontSize="xs"
-                color="gray.500"
+                color="#23272f"
                 textTransform="uppercase"
               >
                 Asignación Actual
@@ -164,19 +164,19 @@ export const TarjetaDetailModal = ({
               {tarjeta.usuario ? (
                 <HStack gap={3}>
                   <Box p={2} bg="white" borderRadius="full" shadow="sm">
-                    <User size={18} color="#4A5568" />
+                    <User size={18} color="#23272f" />
                   </Box>
                   <VStack align="start" gap={0}>
-                    <Text fontWeight="semibold" color="gray.800" fontSize="sm">
+                    <Text fontWeight="semibold" color="#23272f" fontSize="sm">
                       {tarjeta.usuario.nombre} {tarjeta.usuario.apellido}
                     </Text>
-                    <Text fontSize="xs" color="gray.500">
+                    <Text fontSize="xs" color="#23272f">
                       C.I: {tarjeta.usuario.cedula}
                     </Text>
                   </VStack>
                 </HStack>
               ) : (
-                <Text color="gray.500" fontSize="sm" fontStyle="italic">
+                <Text color="#23272f" fontSize="sm" fontStyle="italic">
                   Sin usuario asignado.
                 </Text>
               )}
@@ -187,20 +187,20 @@ export const TarjetaDetailModal = ({
               <Text
                 fontWeight="bold"
                 fontSize="xs"
-                color="gray.500"
+                color="#23272f"
                 textTransform="uppercase"
               >
                 Tiempos
               </Text>
               <VStack align="start" gap={1}>
-                <HStack fontSize="xs" color="gray.600">
+                <HStack fontSize="xs" color="#23272f">
                   <Calendar size={12} />
                   <Text>
                     <strong>Registro:</strong> {formatDate(tarjeta.creado_el)}
                   </Text>
                 </HStack>
                 {tarjeta.asignada_el && (
-                  <HStack fontSize="xs" color="gray.600">
+                  <HStack fontSize="xs" color="#23272f">
                     <ShieldCheck size={12} />
                     <Text>
                       <strong>Asignada:</strong>{" "}
@@ -221,7 +221,7 @@ export const TarjetaDetailModal = ({
           flexDirection="column"
           overflow="hidden"
         >
-          <Text fontWeight="bold" fontSize="sm" color="gray.700" mb={3}>
+          <Text fontWeight="bold" fontSize="sm" color="#23272f" mb={3}>
             Historial de Eventos
           </Text>
           {tarjeta.historial_asignaciones &&
@@ -248,19 +248,19 @@ export const TarjetaDetailModal = ({
                     <Badge colorPalette="blue" variant="subtle" size="sm">
                       {hist.accion}
                     </Badge>
-                    <Text fontSize="xs" color="gray.500" mt={1}>
+                    <Text fontSize="xs" color="#23272f" mt={1}>
                       {formatDate(hist.fecha)}
                     </Text>
                   </VStack>
                   <Text
                     fontSize="sm"
                     fontWeight="medium"
-                    color="gray.700"
+                    color="#23272f"
                     textAlign="right"
                   >
                     {hist.usuario.nombre} {hist.usuario.apellido}
                     <br />
-                    <Text as="span" fontSize="xs" color="gray.400">
+                    <Text as="span" fontSize="xs" color="#23272f">
                       {hist.usuario.cedula}
                     </Text>
                   </Text>
@@ -270,7 +270,7 @@ export const TarjetaDetailModal = ({
           ) : (
             <Text
               fontSize="sm"
-              color="gray.500"
+              color="#23272f"
               fontStyle="italic"
               textAlign="center"
               py={4}

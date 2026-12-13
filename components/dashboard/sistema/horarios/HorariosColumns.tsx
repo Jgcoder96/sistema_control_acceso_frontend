@@ -25,7 +25,7 @@ export const getHorariosColumns = ({
     width: "15%",
     textAlign: "center",
     render: (item) => (
-      <Text fontSize="sm" color="gray.500" truncate maxW="120px" mx="auto">
+      <Text fontSize="sm" color="#23272f" truncate maxW="120px" mx="auto">
         {item.id.substring(0, 8)}...
       </Text>
     ),
@@ -36,7 +36,7 @@ export const getHorariosColumns = ({
     width: "30%",
     textAlign: "center",
     render: (item) => (
-      <Text fontWeight="semibold" color="gray.850">
+      <Text fontWeight="semibold" color="#23272f">
         {item.nombre}
       </Text>
     ),

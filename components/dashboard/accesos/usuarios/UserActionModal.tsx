@@ -318,7 +318,7 @@ export const UserActionModal = ({
             <Text
               fontSize="2xl"
               fontWeight="bold"
-              color="gray.850"
+              color="#23272f"
               lineHeight="1.2"
             >
               {mode === "create"

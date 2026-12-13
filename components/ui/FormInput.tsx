@@ -26,7 +26,7 @@ export const FormInput = ({
   placeholder,
 }: FormInputProps) => (
   <Field.Root invalid={!!error}>
-    <Field.Label fontSize="xs" fontWeight="bold" color="gray.500">
+    <Field.Label fontSize="xs" fontWeight="bold" color="#23272f">
       {label}
     </Field.Label>
     <Input

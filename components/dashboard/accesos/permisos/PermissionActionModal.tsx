@@ -127,7 +127,7 @@ export const PermissionActionModal = ({
             <Text
               fontSize="xl"
               fontWeight="bold"
-              color="gray.800"
+              color="#23272f"
               lineHeight="1.2"
             >
               {mode === "create" ? "Registrar Permiso" : permission?.slug}

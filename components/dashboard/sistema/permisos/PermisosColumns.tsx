@@ -23,7 +23,7 @@ export const getPermisosColumns = ({
     width: "15%",
     textAlign: "center",
     render: (item) => (
-      <Text fontSize="sm" color="gray.500" truncate maxW="120px" mx="auto">
+      <Text fontSize="sm" color="#23272f" truncate maxW="120px" mx="auto">
         {item.id.substring(0, 8)}...
       </Text>
     ),
@@ -34,10 +34,10 @@ export const getPermisosColumns = ({
     textAlign: "center",
     render: (item) => (
       <VStack align="center" gap={0}>
-        <Text fontWeight="semibold" fontSize="sm" color="gray.800">
+        <Text fontWeight="semibold" fontSize="sm" color="#23272f">
           {item.usuario}
         </Text>
-        <Text fontSize="xs" color="gray.500">
+        <Text fontSize="xs" color="#23272f">
           CI: {item.cedula}
         </Text>
       </VStack>
@@ -49,11 +49,11 @@ export const getPermisosColumns = ({
     textAlign: "center",
     render: (item) => (
       <VStack align="center" gap={0}>
-        <Text fontWeight="medium" fontSize="sm" color="gray.700">
+        <Text fontWeight="medium" fontSize="sm" color="#23272f">
           {item.punto_acceso}
         </Text>
         {item.ubicacion && (
-          <Text fontSize="xs" color="gray.500">
+          <Text fontSize="xs" color="#23272f">
             {item.ubicacion}
           </Text>
         )}

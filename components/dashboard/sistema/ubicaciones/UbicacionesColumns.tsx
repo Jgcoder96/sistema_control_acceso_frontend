@@ -31,7 +31,7 @@ export const getUbicacionesColumns = ({
     render: (item) => (
       <Text
         fontSize="xs"
-        color="gray.500"
+        color="#23272f"
         truncate
         maxW="120px"
         textAlign="center"
@@ -47,7 +47,7 @@ export const getUbicacionesColumns = ({
     width: "20%",
     textAlign: "center",
     render: (item) => (
-      <Text fontWeight="semibold" color="gray.800" fontSize="sm">
+      <Text fontWeight="semibold" color="#23272f" fontSize="sm">
         {item.nombre}
       </Text>
     ),

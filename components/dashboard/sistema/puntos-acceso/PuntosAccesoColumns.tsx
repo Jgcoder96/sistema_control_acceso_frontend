@@ -26,7 +26,7 @@ export const getPuntosAccesoColumns = ({
     header: "ID",
     width: "120px",
     render: (item: PuntoAcceso) => (
-      <Text fontSize="xs" color="gray.500" fontFamily="mono">
+      <Text fontSize="xs" color="#23272f" fontFamily="mono">
         {item.id.substring(0, 8)}...
       </Text>
     ),
@@ -36,7 +36,7 @@ export const getPuntosAccesoColumns = ({
     header: "Nombre",
     width: "200px",
     render: (item: PuntoAcceso) => (
-      <Text fontWeight="semibold" color="gray.800" fontSize="sm">
+      <Text fontWeight="semibold" color="#23272f" fontSize="sm">
         {item.nombre}
       </Text>
     ),
@@ -46,7 +46,7 @@ export const getPuntosAccesoColumns = ({
     header: "Dirección MAC",
     width: "180px",
     render: (item: PuntoAcceso) => (
-      <Text color="gray.600" fontSize="sm" fontFamily="mono">
+      <Text color="#23272f" fontSize="sm" fontFamily="mono">
         {item.mac}
       </Text>
     ),
@@ -56,7 +56,7 @@ export const getPuntosAccesoColumns = ({
     header: "Ubicación",
     width: "200px",
     render: (item: PuntoAcceso) => (
-      <Text color="gray.600" fontSize="sm">
+      <Text color="#23272f" fontSize="sm">
         {item.ubicacion?.nombre || "Sin Asignar"}
       </Text>
     ),

@@ -58,12 +58,12 @@ export const UserForm = ({
       />
       {/* Selector de Archivo customizado para integrarse visualmente a Chakra UI */}
       <Field.Root invalid={!!errors.foto}>
-        <Field.Label fontSize="xs" fontWeight="bold" color="gray.500" mb={1}>
+        <Field.Label fontSize="xs" fontWeight="bold" color="#23272f" mb={1}>
           FOTO PERFIL
         </Field.Label>
         <Text
           fontSize="xs"
-          color={selectedFile ? "green.500" : "gray.400"}
+          color={selectedFile ? "green.500" : "#23272f"}
           fontWeight="medium"
         >
           {selectedFile

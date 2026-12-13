@@ -118,8 +118,7 @@ export function AccessEventCard({ event }: { event: AccessEventData }) {
             <Text
               fontWeight="extrabold"
               fontSize="xl"
-              color={isGranted ? "green.600" : "red.600"}
-              _dark={{ color: isGranted ? "green.400" : "red.400" }}
+              color="#23272f"
               letterSpacing="tight"
             >
               {userName}
@@ -128,7 +127,7 @@ export function AccessEventCard({ event }: { event: AccessEventData }) {
               variant="subtle"
               bg="blackAlpha.50"
               _dark={{ bg: "whiteAlpha.100" }}
-              color="gray.500"
+              color="#23272f"
               borderRadius="md"
               px={2}
               py={0.5}
@@ -148,8 +147,7 @@ export function AccessEventCard({ event }: { event: AccessEventData }) {
             <Text
               fontSize="sm"
               fontWeight="bold"
-              color={isGranted ? "green.700" : "red.700"}
-              _dark={{ color: isGranted ? "green.300" : "red.300" }}
+              color="#23272f"
               textTransform="uppercase"
               letterSpacing="wider"
             >
@@ -168,8 +166,7 @@ export function AccessEventCard({ event }: { event: AccessEventData }) {
             <Flex
               align="center"
               gap={1.5}
-              color="gray.600"
-              _dark={{ color: "gray.400" }}
+              color="#23272f"
             >
               <Icon as={MapPin} boxSize={4} />
               <Text fontSize="xs" fontWeight="medium">
@@ -180,8 +177,7 @@ export function AccessEventCard({ event }: { event: AccessEventData }) {
             <Flex
               align="center"
               gap={1.5}
-              color="gray.600"
-              _dark={{ color: "gray.400" }}
+              color="#23272f"
             >
               <Icon as={DoorOpen} boxSize={4} />
               <Text fontSize="xs" fontWeight="medium">

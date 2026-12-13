@@ -104,12 +104,12 @@ export const BaseModal = ({
                     <Dialog.Title
                       fontSize="2xl"
                       fontWeight="bold"
-                      color="gray.800"
+                      color="#23272f"
                     >
                       {title}
                     </Dialog.Title>
                     {subtitle && (
-                      <Text fontSize="xs" color="gray.500">
+                      <Text fontSize="xs" color="#23272f">
                         {subtitle}
                       </Text>
                     )}

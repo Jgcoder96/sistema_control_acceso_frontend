@@ -71,7 +71,7 @@ export const RolePermissionsForm = ({
   return (
     <VStack align="stretch" gap={4} w="full">
       <HStack justify="space-between" align="center" w="full">
-        <Text fontSize="xs" fontWeight="bold" color="gray.500">
+        <Text fontSize="xs" fontWeight="bold" color="#23272f">
           SELECCIONA LOS PERMISOS A ASIGNAR
         </Text>
       </HStack>
@@ -109,7 +109,7 @@ export const RolePermissionsForm = ({
         </Center>
       ) : allPermissions.length === 0 ? (
         <Center h="300px">
-          <Text fontSize="sm" color="gray.400">
+          <Text fontSize="sm" color="#23272f">
             {searchTerm
               ? "No se encontraron permisos que coincidan con la búsqueda."
               : "No se encontraron permisos registrados."}
@@ -163,12 +163,12 @@ export const RolePermissionsForm = ({
                       <Text
                         fontWeight="semibold"
                         fontSize="sm"
-                        color="gray.700"
+                        color="#23272f"
                       >
                         {permission.slug}
                       </Text>
                       {permission.descripcion && (
-                        <Text fontSize="xs" color="gray.500">
+                        <Text fontSize="xs" color="#23272f">
                           {permission.descripcion}
                         </Text>
                       )}

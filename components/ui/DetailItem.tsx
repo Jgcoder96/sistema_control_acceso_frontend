@@ -16,14 +16,14 @@ interface DetailItemProps {
  */
 export const DetailItem = ({ icon, label, value }: DetailItemProps) => (
   <HStack gap={3} align="start">
-    <Box color="gray.400" mt="1">
+    <Box color="#23272f" mt="1">
       {icon}
     </Box>
     <VStack align="start" gap={0}>
-      <Text fontSize="10px" fontWeight="bold" color="gray.400">
+      <Text fontSize="10px" fontWeight="bold" color="#23272f">
         {label}
       </Text>
-      <Text fontSize="sm" color="gray.700" fontWeight="medium">
+      <Text fontSize="sm" color="#23272f" fontWeight="medium">
         {value}
       </Text>
     </VStack>

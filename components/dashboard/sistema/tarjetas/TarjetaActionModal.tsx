@@ -141,7 +141,7 @@ export const TarjetaActionModal = ({
             <Text
               fontSize="xl"
               fontWeight="bold"
-              color="gray.800"
+              color="#23272f"
               lineHeight="1.2"
             >
               {tarjeta.codigo}
@@ -167,7 +167,7 @@ export const TarjetaActionModal = ({
       <VStack align="stretch" gap={4} w="full" pt={4} pb={2}>
         <Text
           fontSize="md"
-          color="gray.700"
+          color="#23272f"
           lineHeight="tall"
           textAlign="center"
         >

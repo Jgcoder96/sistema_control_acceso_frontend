@@ -55,7 +55,7 @@ export default function UnauthorizedPage() {
             <Heading size="lg" color="gray.800" mb={2}>
               Acceso Denegado
             </Heading>
-            <Text color="gray.500" fontSize="md">
+            <Text color="#23272f" fontSize="md">
               No tienes los permisos necesarios para acceder a este módulo. Si
               crees que esto es un error, contacta a un administrador.
             </Text>

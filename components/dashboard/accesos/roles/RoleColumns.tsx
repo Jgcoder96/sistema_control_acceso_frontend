@@ -36,7 +36,7 @@ export const getRoleColumns = (
             <Text fontWeight="bold" fontSize="sm">
               {r.nombre}
             </Text>
-            <Text fontSize="xs" color="gray.400">
+            <Text fontSize="xs" color="#23272f">
               ID: {r.id.slice(0, 8)}...
             </Text>
           </Box>
@@ -47,11 +47,12 @@ export const getRoleColumns = (
   {
     header: "Descripción",
     width: "350px",
-    textAlign: "left",
+    textAlign: "center",
     render: (r: Role) => (
       <Text
         fontSize="sm"
-        color="gray.500"
+        color="#23272f"
+        textAlign="center"
         whiteSpace="nowrap"
         overflow="hidden"
         textOverflow="ellipsis"

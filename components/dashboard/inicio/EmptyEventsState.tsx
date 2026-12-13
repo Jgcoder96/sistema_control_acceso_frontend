@@ -21,13 +21,13 @@ export function EmptyEventsState() {
       justifyContent="center"
       h="100%"
       py={20}
-      color="gray.400"
+      color="#23272f"
     >
       <Icon as={DoorOpen} boxSize={16} mb={4} opacity={0.5} />
       <Text fontSize="xl" fontWeight="medium">
         Esperando actividad en los accesos...
       </Text>
-      <Text fontSize="sm" mt={2} opacity={0.7}>
+      <Text fontSize="sm" mt={2}>
         El sistema está monitoreando en tiempo real.
       </Text>
     </MotionBox>

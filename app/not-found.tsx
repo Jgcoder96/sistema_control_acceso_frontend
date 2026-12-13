@@ -66,7 +66,7 @@ export default function NotFoundPage() {
           <Heading size="md" color="gray.700" fontWeight="bold">
             ¡Ups! Ruta Desconocida
           </Heading>
-          <Text color="gray.500" fontSize="sm">
+          <Text color="#23272f" fontSize="sm">
             Te has adentrado en territorio inexplorado del sistema.
           </Text>
         </VStack>

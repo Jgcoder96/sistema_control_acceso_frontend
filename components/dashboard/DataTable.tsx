@@ -201,7 +201,7 @@ export function DataTable<T>({
                         <Center py={20}>
                           <VStack gap={2}>
                             <SearchX size={48} color="#9CA3AF" />
-                            <Text color="gray.500" fontWeight="medium">
+                            <Text color="#23272f" fontWeight="medium">
                               No se encontraron resultados
                             </Text>
                           </VStack>
@@ -292,7 +292,7 @@ export function DataTable<T>({
                         bg={
                           actualCurrentPage === p ? "brand.500" : "transparent"
                         }
-                        color={actualCurrentPage === p ? "white" : "gray.600"}
+                        color={actualCurrentPage === p ? "white" : "#23272f"}
                         borderRadius="full"
                         minW="32px"
                         h="32px"
@@ -302,7 +302,7 @@ export function DataTable<T>({
                         {p}
                       </Button>
                     ) : (
-                      <Text key={i} px={2} color="gray.500" fontSize="sm">
+                      <Text key={i} px={2} color="#23272f" fontSize="sm">
                         {p}
                       </Text>
                     ),

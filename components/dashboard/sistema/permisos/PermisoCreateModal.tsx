@@ -178,7 +178,7 @@ export const PermisoCreateModal = ({
             <Text
               fontSize="xl"
               fontWeight="bold"
-              color="gray.800"
+              color="#23272f"
               lineHeight="1.2"
             >
               Otorgar Acceso
@@ -194,7 +194,7 @@ export const PermisoCreateModal = ({
     >
       <VStack align="stretch" gap={5} w="full" pt={4} pb={2}>
         <Box>
-          <Text fontSize="sm" fontWeight="medium" color="gray.700" mb={2}>
+          <Text fontSize="sm" fontWeight="medium" color="#23272f" mb={2}>
             Usuario
           </Text>
           <AsyncDropdown
@@ -206,7 +206,7 @@ export const PermisoCreateModal = ({
           />
         </Box>
         <Box>
-          <Text fontSize="sm" fontWeight="medium" color="gray.700" mb={2}>
+          <Text fontSize="sm" fontWeight="medium" color="#23272f" mb={2}>
             Ubicación (Opcional)
           </Text>
           <AsyncDropdown
@@ -219,12 +219,12 @@ export const PermisoCreateModal = ({
             placeholder="Todas las ubicaciones..."
             width="full"
           />
-          <Text fontSize="xs" color="gray.500" mt={1}>
+          <Text fontSize="xs" color="#23272f" mt={1}>
             Filtra los puntos de acceso por ubicación
           </Text>
         </Box>
         <Box>
-          <Text fontSize="sm" fontWeight="medium" color="gray.700" mb={2}>
+          <Text fontSize="sm" fontWeight="medium" color="#23272f" mb={2}>
             Punto de Acceso
           </Text>
           <AsyncDropdown
@@ -236,7 +236,7 @@ export const PermisoCreateModal = ({
           />
         </Box>
         <Box>
-          <Text fontSize="sm" fontWeight="medium" color="gray.700" mb={2}>
+          <Text fontSize="sm" fontWeight="medium" color="#23272f" mb={2}>
             Horario Permitido
           </Text>
           <AsyncDropdown

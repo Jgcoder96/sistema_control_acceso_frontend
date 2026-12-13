@@ -44,7 +44,7 @@ export const getTarjetasColumns = ({
     width: "10%",
     textAlign: "center",
     render: (item) => (
-      <Text fontSize="sm" color="gray.500" truncate maxW="120px" mx="auto">
+      <Text fontSize="sm" color="#23272f" truncate maxW="120px" mx="auto">
         {item.id.substring(0, 8)}...
       </Text>
     ),
@@ -55,7 +55,7 @@ export const getTarjetasColumns = ({
     width: "20%",
     textAlign: "center",
     render: (item) => (
-      <Text fontWeight="bold" color="gray.800" letterSpacing="wide">
+      <Text fontWeight="bold" color="#23272f" letterSpacing="wide">
         {item.codigo}
       </Text>
     ),
@@ -67,17 +67,17 @@ export const getTarjetasColumns = ({
     render: (item) => {
       if (!item.usuario) {
         return (
-          <Text fontSize="sm" color="gray.400" fontStyle="italic">
+          <Text fontSize="sm" color="#23272f" fontStyle="italic">
             Sin asignar
           </Text>
         );
       }
       return (
         <Box>
-          <Text fontWeight="semibold" color="gray.800">
+          <Text fontWeight="semibold" color="#23272f">
             {item.usuario.nombre} {item.usuario.apellido}
           </Text>
-          <Text fontSize="xs" color="gray.500">
+          <Text fontSize="xs" color="#23272f">
             C.I: {item.usuario.cedula}
           </Text>
         </Box>

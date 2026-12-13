@@ -20,7 +20,7 @@ export const PermissionDeleteConfirm = ({
       </Center>
 
       <VStack gap={1} textAlign="center">
-        <Text fontSize="lg" fontWeight="bold" color="gray.800">
+        <Text fontSize="lg" fontWeight="bold" color="#23272f">
           ¿Deseas eliminar {slug}?
         </Text>
       </VStack>

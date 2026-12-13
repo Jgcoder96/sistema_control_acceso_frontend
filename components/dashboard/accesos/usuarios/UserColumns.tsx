@@ -34,7 +34,7 @@ export const getUserColumns = (
             >
               {u.nombre} {u.apellido}
             </Text>
-            <Text fontSize="xs" color="gray.400">
+            <Text fontSize="xs" color="#23272f">
               ID: {u.id.slice(0, 8)}...
             </Text>
           </Box>

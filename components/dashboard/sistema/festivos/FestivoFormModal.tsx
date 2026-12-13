@@ -130,7 +130,7 @@ export const FestivoFormModal = ({
             <Text
               fontSize="2xl"
               fontWeight="bold"
-              color="gray.850"
+              color="#23272f"
               lineHeight="1.2"
             >
               {isEditing ? festivo?.nombre || "Editar" : "Registrar Feriado"}
@@ -188,7 +188,7 @@ export const FestivoFormModal = ({
           borderRadius="md"
           bg="gray.50"
         >
-          <Text fontWeight="semibold" mb={3} fontSize="sm" color="gray.600">
+          <Text fontWeight="semibold" mb={3} fontSize="sm" color="#23272f">
             Detalles de la Fecha
           </Text>
           <Grid templateColumns={{ base: "1fr", sm: "1fr 1fr" }} gap={4}>
@@ -224,7 +224,7 @@ export const FestivoFormModal = ({
             <Field.Root invalid={!!errors.anio} gridColumn={{ sm: "span 2" }}>
               <Field.Label fontSize="xs">
                 Año{" "}
-                <Text as="span" color="gray.400" fontWeight="normal">
+                <Text as="span" color="#23272f" fontWeight="normal">
                   (Opcional para feriados recurrentes)
                 </Text>
               </Field.Label>

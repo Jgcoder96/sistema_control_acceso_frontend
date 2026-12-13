@@ -67,7 +67,7 @@ export const PuntoAccesoDeleteModal = ({
             <Text
               fontSize="2xl"
               fontWeight="bold"
-              color="gray.850"
+              color="#23272f"
               lineHeight="1.2"
             >
               {punto.nombre}
@@ -114,7 +114,7 @@ export const PuntoAccesoDeleteModal = ({
         </Center>
 
         <VStack gap={1} textAlign="center">
-          <Text fontSize="lg" fontWeight="bold" color="gray.800">
+          <Text fontSize="lg" fontWeight="bold" color="#23272f">
             {isDeleted
               ? `¿Deseas restaurar "${punto.nombre}"?`
               : `¿Deseas eliminar "${punto.nombre}"?`}

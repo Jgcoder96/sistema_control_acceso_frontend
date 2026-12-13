@@ -164,7 +164,7 @@ export const TarjetaAssignModal = ({
             <Text
               fontSize="xl"
               fontWeight="bold"
-              color="gray.800"
+              color="#23272f"
               lineHeight="1.2"
               truncate
               w="full"
@@ -206,7 +206,7 @@ export const TarjetaAssignModal = ({
             left="3"
             top="0"
             bottom="0"
-            color="gray.400"
+            color="#23272f"
             zIndex="10"
           >
             <Search size={18} />
@@ -244,14 +244,14 @@ export const TarjetaAssignModal = ({
             <Center flex="1" minH="200px">
               <VStack gap={3}>
                 <Spinner color="green.500" />
-                <Text color="gray.500" fontSize="sm">
+                <Text color="#23272f" fontSize="sm">
                   Buscando usuarios...
                 </Text>
               </VStack>
             </Center>
           ) : users.length === 0 ? (
             <Center flex="1" minH="200px" p={4} textAlign="center">
-              <Text color="gray.500" fontSize="sm">
+              <Text color="#23272f" fontSize="sm">
                 No se encontraron usuarios activos.
               </Text>
             </Center>
@@ -282,7 +282,7 @@ export const TarjetaAssignModal = ({
                     <Box
                       p={2}
                       bg={isSelected ? "green.500" : "gray.100"}
-                      color={isSelected ? "white" : "gray.500"}
+                      color={isSelected ? "white" : "#23272f"}
                       borderRadius="full"
                       flexShrink={0}
                     >
@@ -291,14 +291,14 @@ export const TarjetaAssignModal = ({
                     <VStack align="start" gap={0} flex="1" overflow="hidden">
                       <Text
                         fontWeight={isSelected ? "bold" : "medium"}
-                        color={isSelected ? "green.800" : "gray.700"}
+                        color={isSelected ? "green.800" : "#23272f"}
                         fontSize="sm"
                         truncate
                         w="full"
                       >
                         {u.nombre} {u.apellido}
                       </Text>
-                      <Text fontSize="xs" color="gray.500" truncate w="full">
+                      <Text fontSize="xs" color="#23272f" truncate w="full">
                         C.I: {u.cedula}
                       </Text>
                     </VStack>
@@ -343,7 +343,7 @@ export const TarjetaAssignModal = ({
                         size="sm"
                         variant={page === i + 1 ? "solid" : "ghost"}
                         bg={page === i + 1 ? "green.500" : "transparent"}
-                        color={page === i + 1 ? "white" : "gray.600"}
+                        color={page === i + 1 ? "white" : "#23272f"}
                         borderRadius="full"
                         minW="32px"
                         h="32px"

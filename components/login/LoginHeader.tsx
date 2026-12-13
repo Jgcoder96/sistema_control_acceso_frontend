@@ -14,7 +14,7 @@ export const LoginHeader = () => (
     >
       Iniciar Sesión
     </Heading>
-    <Text color="gray.500" fontSize="md" fontWeight="medium">
+    <Text color="#23272f" fontSize="md" fontWeight="medium">
       Introduce tus credenciales para acceder al sistema
     </Text>
   </Stack>

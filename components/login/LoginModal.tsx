@@ -59,7 +59,7 @@ export const LoginModal = ({
               fontWeight="bold"
               textAlign="center"
               width="full"
-              color="gray.800"
+              color="#23272f"
             >
               {title}
             </Dialog.Title>
@@ -67,7 +67,7 @@ export const LoginModal = ({
 
           <Dialog.Body p="0" width="full">
             <Text
-              color="gray.600"
+              color="#23272f"
               fontSize="md"
               fontWeight="medium"
               lineHeight="tall"

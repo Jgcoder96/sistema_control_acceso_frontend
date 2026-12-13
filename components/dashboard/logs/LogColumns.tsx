@@ -17,7 +17,7 @@ export const getLogColumns = (
     key: "fecha",
     width: "180px",
     render: (l: Log) => (
-      <Text fontSize="sm" color="gray.600">
+      <Text fontSize="sm" color="#23272f">
         {l.fecha}
       </Text>
     ),
@@ -67,7 +67,7 @@ export const getLogColumns = (
               >
                 {nombre}
               </Text>
-              <Text fontSize="xs" color="gray.400">
+              <Text fontSize="xs" color="#23272f">
                 {subtexto}
               </Text>
             </Box>
@@ -102,7 +102,7 @@ export const getLogColumns = (
           ? l.ubicacion.nombre
           : l.ubicacion;
       return (
-        <Text fontSize="sm" color="gray.600">
+        <Text fontSize="sm" color="#23272f">
           {ubiName || "-"}
         </Text>
       );
@@ -118,7 +118,7 @@ export const getLogColumns = (
           ? l.punto_acceso.nombre
           : l.punto_acceso;
       return (
-        <Text fontSize="sm" color="gray.600">
+        <Text fontSize="sm" color="#23272f">
           {ptoName || "-"}
         </Text>
       );

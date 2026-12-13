@@ -18,8 +18,10 @@ export const getPermissionColumns = (
   {
     key: "id",
     header: "ID",
+    width: "160px",
+    textAlign: "center",
     render: (item: Permission) => (
-      <Text fontSize="xs" color="gray.500" fontFamily="mono">
+      <Text fontSize="xs" color="#23272f" fontFamily="mono">
         {item.id.substring(0, 8)}...
       </Text>
     ),
@@ -27,8 +29,10 @@ export const getPermissionColumns = (
   {
     key: "slug",
     header: "Slug",
+    width: "200px",
+    textAlign: "center",
     render: (item: Permission) => (
-      <Text fontWeight="semibold" color="gray.800" fontSize="sm">
+      <Text fontWeight="semibold" color="#23272f" fontSize="sm">
         {item.slug}
       </Text>
     ),
@@ -36,11 +40,14 @@ export const getPermissionColumns = (
   {
     key: "descripcion",
     header: "Descripción",
+    width: "300px",
+    textAlign: "center",
     render: (item: Permission) => (
       <Text
-        color="gray.600"
+        color="#23272f"
         fontSize="sm"
-        maxW="250px"
+        w="full"
+        textAlign="center"
         // Truncado de texto nativo compatible con todas las versiones de Chakra/React
         whiteSpace="nowrap"
         overflow="hidden"
@@ -52,6 +59,8 @@ export const getPermissionColumns = (
   },
   {
     header: "Estado",
+    width: "160px",
+    textAlign: "center",
     render: (item: Permission) => (
       <Badge
         colorPalette={!item.eliminado_el ? "green" : "red"}
@@ -65,6 +74,8 @@ export const getPermissionColumns = (
   },
   {
     header: "Acciones",
+    width: "180px",
+    textAlign: "center",
     render: (item: Permission) => (
       <HStack gap={2} justify="center" onClick={(e) => e.stopPropagation()}>
         <IconButton

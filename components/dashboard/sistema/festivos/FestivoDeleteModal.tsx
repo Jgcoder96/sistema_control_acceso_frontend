@@ -60,7 +60,7 @@ export const FestivoDeleteModal = ({
             <Text
               fontSize="xl"
               fontWeight="bold"
-              color="gray.800"
+              color="#23272f"
               lineHeight="1.2"
             >
               {festivo.nombre}
@@ -107,7 +107,7 @@ export const FestivoDeleteModal = ({
         </Center>
 
         <VStack gap={1} textAlign="center">
-          <Text fontSize="lg" fontWeight="bold" color="gray.800">
+          <Text fontSize="lg" fontWeight="bold" color="#23272f">
             {isDeleted
               ? `¿Deseas restaurar "${festivo.nombre}"?`
               : `¿Deseas eliminar "${festivo.nombre}"?`}

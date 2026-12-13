@@ -77,7 +77,7 @@ export const TarjetaCreateModal = ({
             <Text
               fontSize="xl"
               fontWeight="bold"
-              color="gray.800"
+              color="#23272f"
               lineHeight="1.2"
               truncate
               w="full"
@@ -94,7 +94,7 @@ export const TarjetaCreateModal = ({
     >
       <VStack align="stretch" gap={4} w="full" pt={2} pb={2}>
         <Field.Root invalid={!!errors.codigo}>
-          <Field.Label fontWeight="medium" color="gray.700">
+          <Field.Label fontWeight="medium" color="#23272f">
             Código RFID
           </Field.Label>
           <Controller

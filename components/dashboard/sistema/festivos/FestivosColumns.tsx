@@ -43,7 +43,7 @@ export const getFestivosColumns = ({
     width: "15%",
     textAlign: "center",
     render: (item) => (
-      <Text fontSize="sm" color="gray.500" truncate maxW="120px" mx="auto">
+      <Text fontSize="sm" color="#23272f" truncate maxW="120px" mx="auto">
         {item.id.substring(0, 8)}...
       </Text>
     ),
@@ -54,7 +54,7 @@ export const getFestivosColumns = ({
     width: "35%",
     textAlign: "center",
     render: (item) => (
-      <Text fontWeight="semibold" color="gray.850">
+      <Text fontWeight="semibold" color="#23272f">
         {item.nombre}
       </Text>
     ),
@@ -66,7 +66,7 @@ export const getFestivosColumns = ({
     render: (item) => {
       const mes = meses[item.mes - 1] || item.mes;
       return (
-        <Text fontSize="sm" color="gray.600" fontWeight="medium">
+        <Text fontSize="sm" color="#23272f" fontWeight="medium">
           {item.dia} de {mes}
           {item.anio ? ` de ${item.anio}` : " (Anual)"}
         </Text>

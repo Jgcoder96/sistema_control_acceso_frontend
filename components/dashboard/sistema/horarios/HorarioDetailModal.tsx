@@ -82,7 +82,7 @@ export const HorarioDetailModal = ({
             <Text
               fontSize="2xl"
               fontWeight="bold"
-              color="gray.850"
+              color="#23272f"
               lineHeight="1.2"
             >
               {horario.nombre}
@@ -146,7 +146,7 @@ export const HorarioDetailModal = ({
           <Text
             fontSize="sm"
             fontWeight="bold"
-            color="gray.700"
+            color="#23272f"
             mb={4}
             flexShrink={0}
           >
@@ -190,7 +190,7 @@ export const HorarioDetailModal = ({
                   >
                     {det.dia_semana || "Festivo"}
                   </Badge>
-                  <HStack gap={1} color="gray.600" fontSize="sm">
+                  <HStack gap={1} color="#23272f" fontSize="sm">
                     <Clock size={14} />
                     <Text>
                       {det.hora_inicio} - {det.hora_fin}
@@ -207,14 +207,14 @@ export const HorarioDetailModal = ({
                     <CheckCircle2 size={14} /> <Text>Aplica a Festivos</Text>
                   </HStack>
                 ) : (
-                  <HStack gap={1} color="gray.400" fontSize="xs">
+                  <HStack gap={1} color="#23272f" fontSize="xs">
                     <XCircle size={14} /> <Text>No Festivo</Text>
                   </HStack>
                 )}
               </HStack>
             ))}
             {horario.horario_detalles.length === 0 && (
-              <Text fontSize="sm" color="gray.500" fontStyle="italic">
+              <Text fontSize="sm" color="#23272f" fontStyle="italic">
                 No hay días configurados.
               </Text>
             )}

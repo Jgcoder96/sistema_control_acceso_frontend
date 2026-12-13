@@ -117,7 +117,7 @@ export const UserDetailView = ({
             </HStack>
           </Box>
         ) : (
-          <Text fontSize="sm" color="gray.400">
+          <Text fontSize="sm" color="#23272f">
             Sin roles asignados.
           </Text>
         )}

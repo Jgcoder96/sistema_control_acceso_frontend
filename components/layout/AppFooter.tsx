@@ -8,7 +8,7 @@ export const AppFooter = () => (
   <Flex justify="center" pb={6} pt={{ base: 4, md: 0 }}>
     <Text
       fontSize="9px"
-      color="gray.400"
+      color="#23272f"
       fontWeight="bold"
       letterSpacing="0.3em"
       suppressHydrationWarning
